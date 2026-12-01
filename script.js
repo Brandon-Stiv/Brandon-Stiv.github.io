@@ -77,7 +77,7 @@ document.querySelectorAll(".memory-card").forEach((card, index) => {
     card.setAttribute("role", "button");
 });
 
-document.querySelectorAll("section > .section-heading, .letter-copy, .letter-panel, .song-card").forEach((element, index) => {
+document.querySelectorAll("section > .section-heading, .letter-copy, .letter-panel, .song-card, .bible-card").forEach((element, index) => {
     element.classList.add("reveal-item");
     element.style.setProperty("--card-index", index % 5);
 });
